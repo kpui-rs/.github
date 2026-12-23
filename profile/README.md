@@ -17,9 +17,9 @@
 
 | Repository | Role | Highlights | License |
 | :--- | :--- | :--- | :--- |
-| [**kpui-rs/kpui**](https://github.com/kpui-rs/kpui) | Core UI Framework / 核心原生框架 | 27 Cargo packages, 32B `Slot` kernel, D3D11 AOT + `64×64` CPU SIMD rasterizer, headless `kpui_test` & `kpui_mcp` | `Apache-2.0` |
-| [**kpui-rs/kpui-docs**](https://github.com/kpui-rs/kpui-docs) | Official Docs / 双语官方文档站 | Bilingual (`zh-CN` / `en-US`) guides, architecture docs, [`/llms.txt`](https://kpui-rs.github.io/kpui-docs/llms.txt) & [`/SKILL.md`](https://kpui-rs.github.io/kpui-docs/SKILL.md) | `Apache-2.0` |
-| [**kpui-rs/kode**](https://github.com/kpui-rs/kode) | Native Code Editor / 原生编辑器工作台 | Zero-WebView workbench built on KPUI's public extension seams (GB-scale buffer, ConPTY terminal, Git diff) | `GPL-3.0-or-later` |
+| [**kpui**](https://github.com/kpui-rs/kpui) | Core UI Framework / 核心原生框架 | 27 Cargo packages, 32B `Slot` kernel, D3D11 AOT + `64×64` CPU SIMD rasterizer, headless `kpui_test` & `kpui_mcp` | `Apache-2.0` |
+| [**kpui-docs**](https://github.com/kpui-rs/kpui-docs) | Official Docs / 双语官方文档站 | Bilingual (`zh-CN` / `en-US`) guides, architecture docs, [`/llms.txt`](https://kpui-rs.github.io/kpui-docs/llms.txt) & [`/SKILL.md`](https://kpui-rs.github.io/kpui-docs/SKILL.md) | `Apache-2.0` |
+| [**kode**](https://github.com/kpui-rs/kode) | Native Code Editor / 原生编辑器工作台 | Zero-WebView workbench built on KPUI's public extension seams (GB-scale buffer, ConPTY terminal, Git diff) | `GPL-3.0` |
 
 ## Why KPUI / 核心设计原则
 
